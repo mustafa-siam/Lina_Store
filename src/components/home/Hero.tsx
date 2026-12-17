@@ -3,11 +3,10 @@
 import React, { useState, useEffect } from 'react';
 
 const SLIDES = [
-  'https://i.ibb.co.com/0Vz0XVhn/h4.jpg',
-  'https://i.ibb.co.com/Pzj36rKP/h1.png',
-  'https://i.ibb.co.com/Pzj36rKP/h1.png',
-  'https://i.ibb.co.com/9Xcv3zZ/h2.png',
-  'https://i.ibb.co.com/vCh6mNGn/h3.png',
+  '/images/hero-1.jpg',
+  '/images/hero-2.jpg',
+  '/images/hero-3.jpg',
+  '/images/hero-4.jpg',
 ];
 
 export default function Hero() {

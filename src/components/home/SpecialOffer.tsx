@@ -12,9 +12,10 @@ export default function SpecialOffer() {
           className="rounded-3xl overflow-hidden shadow-md"
         >
           <img
-            src="https://i.ibb.co.com/DfRGjGDL/poster.jpg"
-            alt="Special Offer Poster"
+            src="/images/poster-offer.jpg"
+            alt="Special offer - fresh groceries and deals"
             className="w-full h-auto object-cover block"
+            loading="lazy"
           />
         </motion.div>
       </div>

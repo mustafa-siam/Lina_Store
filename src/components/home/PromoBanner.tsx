@@ -12,9 +12,10 @@ export default function PromoBanner() {
           className="rounded-3xl overflow-hidden shadow-md"
         >
           <img
-            src="https://i.ibb.co.com/xqys3GcK/poster2.jpg"
-            alt="Special Offer Poster"
+            src="/images/poster-promo.jpg"
+            alt="Promotional banner - fresh picks and grocery deals"
             className="w-full h-auto object-cover block"
+            loading="lazy"
           />
         </motion.div>
       </div>
